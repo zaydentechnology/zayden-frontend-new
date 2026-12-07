@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zayden Tech Solutions | Software, AI, Data &amp; Digital Marketing</title>
+  <meta name="description" content="Zayden Tech Solutions builds your AI workforce: AI agents, voice calls, website and WhatsApp chatbots, lead qualification and CRM integration. Plus custom software, data analytics and digital marketing. Serving UAE, Saudi Arabia and India.">
+  <meta property="og:title" content="Zayden Tech Solutions: Meet your AI workforce">
+  <meta property="og:description" content="Smart agents, voice calls and chatbots that run your customer conversations 24/7.">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+  <!-- Service illustrations (used via <use href="#art-…">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="art-software" viewBox="0 0 160 120">
+        <rect x="12" y="14" width="136" height="92" rx="10"/>
+        <path d="M12 34h136"/>
+        <circle cx="25" cy="24" r="3" style="stroke:var(--art-accent)"/><circle cx="36" cy="24" r="3"/><circle cx="47" cy="24" r="3"/>
+        <path d="M54 54L38 70l16 16" style="stroke:var(--art-accent)"/>
+        <path d="M106 54l16 16-16 16" style="stroke:var(--art-accent)"/>
+        <path d="M90 48L70 92"/>
+        <path d="M118 24h18" opacity=".5"/>
+      </symbol>
+      <symbol id="art-data" viewBox="0 0 160 120">
+        <path d="M18 104h128M18 104V14"/>
+        <rect x="30" y="72" width="14" height="32" rx="3"/><rect x="54" y="56" width="14" height="48" rx="3"/>
+        <rect x="78" y="64" width="14" height="40" rx="3"/><rect x="102" y="40" width="14" height="64" rx="3"/>
+        <path d="M30 58l30-20 26 12 40-30" style="stroke:var(--art-accent)"/>
+        <path d="M114 20h12v12" style="stroke:var(--art-accent)"/>
+        <circle cx="60" cy="38" r="3.5" style="stroke:var(--art-accent)"/><circle cx="86" cy="50" r="3.5" style="stroke:var(--art-accent)"/>
+      </symbol>
+      <symbol id="art-ai" viewBox="0 0 160 120">
+        <rect x="46" y="36" width="60" height="52" rx="10"/>
+        <path d="M60 36V24M76 36V24M92 36V24M60 88v12M76 88v12M92 88v12M46 52H34M46 72H34M106 52h12M106 72h12"/>
+        <text x="76" y="69" text-anchor="middle" style="fill:var(--art-accent);stroke:none;font:800 18px Montserrat, sans-serif">AI</text>
+        <path d="M118 6h28a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6h-18l-8 7v-7h-2a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" style="stroke:var(--art-accent)"/>
+        <path d="M124 19h.01M132 19h.01M140 19h.01" style="stroke:var(--art-accent);stroke-width:3.5"/>
+        <path d="M8 96h26a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H18l-6 5v-5H8a5 5 0 0 1-5-5v-10a5 5 0 0 1 5-5z"/>
+      </symbol>
+      <symbol id="art-support" viewBox="0 0 160 120">
+        <path d="M80 8l42 15v30c0 28-18 48-42 58-24-10-42-30-42-58V23z"/>
+        <path d="M62 60l12 12 26-26" style="stroke:var(--art-accent)"/>
+        <circle cx="132" cy="94" r="12"/><path d="M132 78v4M132 106v4M116 94h4M144 94h4M121 83l3 3M140 102l3 3M121 105l3-3M140 86l3-3"/>
+        <path d="M20 30v14M13 37h14" style="stroke:var(--art-accent)"/>
+      </symbol>
+      <symbol id="art-marketing" viewBox="0 0 160 120">
+        <rect x="10" y="14" width="104" height="24" rx="12"/>
+        <circle cx="136" cy="26" r="10" style="stroke:var(--art-accent)"/><path d="M143 33l9 9" style="stroke:var(--art-accent)"/>
+        <path d="M20 56h64" style="stroke:var(--art-accent)"/><path d="M20 70h48M20 84h56M20 98h40" opacity=".6"/>
+        <path d="M100 106V90M116 106V80M132 106V68M148 106V54"/>
+        <path d="M96 76l20-16 14 8 20-20" style="stroke:var(--art-accent)"/><path d="M140 48h10v10" style="stroke:var(--art-accent)"/>
+      </symbol>
+      <symbol id="art-social" viewBox="0 0 160 120">
+        <rect x="56" y="8" width="48" height="104" rx="10"/>
+        <path d="M74 16h12" opacity=".6"/>
+        <path d="M80 70s-14-8-14-18a7 7 0 0 1 14-3 7 7 0 0 1 14 3c0 10-14 18-14 18z" style="stroke:var(--art-accent)"/>
+        <circle cx="22" cy="30" r="7"/><circle cx="138" cy="36" r="7" style="stroke:var(--art-accent)"/>
+        <circle cx="24" cy="92" r="7" style="stroke:var(--art-accent)"/><circle cx="140" cy="96" r="7"/>
+        <path d="M56 40L29 32M104 44l27-6M56 84L31 90M104 90l29 5" opacity=".6"/>
+      </symbol>
+      <symbol id="art-advertising" viewBox="0 0 160 120">
+        <path d="M30 50h16l46-26v68L46 66H30a6 6 0 0 1-6-6v-4a6 6 0 0 1 6-6z"/>
+        <path d="M40 66l6 26h10l-4-26"/>
+        <path d="M104 44a20 20 0 0 1 0 28M114 34a34 34 0 0 1 0 48" style="stroke:var(--art-accent)"/>
+        <circle cx="140" cy="22" r="12"/><circle cx="140" cy="22" r="5" style="stroke:var(--art-accent)"/>
+      </symbol>
+      <symbol id="art-branding" viewBox="0 0 160 120">
+        <circle cx="40" cy="42" r="20" style="stroke:var(--art-accent)"/><circle cx="64" cy="42" r="20"/><circle cx="52" cy="64" r="20"/>
+        <path d="M120 14l24 24-40 40-30 6 6-30z"/>
+        <path d="M80 78l20-20" style="stroke:var(--art-accent)"/><circle cx="104" cy="54" r="4" style="stroke:var(--art-accent)"/>
+        <path d="M20 104h120" opacity=".5"/>
+      </symbol>
+      <symbol id="art-consulting" viewBox="0 0 160 120">
+        <circle cx="58" cy="48" r="26"/>
+        <path d="M48 74v12h20V74M50 94h16"/>
+        <path d="M58 6v8M28 16l6 6M88 16l-6 6M20 48h8M96 48h-8" style="stroke:var(--art-accent)"/>
+        <path d="M96 108h16V92h16V76h16V60" style="stroke:var(--art-accent)"/>
+        <path d="M120 46l24-24M134 22h10v10"/>
+      </symbol>
+    </defs>
+  </svg>
+  <!-- Drifting coloured light behind the glass panels (home page only) -->
+  <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="nav__logo" aria-label="Zayden Tech Solutions home">
+        <img src="assets/logo-light.png" alt="Zayden Tech Solutions">
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#crm">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="btn btn--primary">Talk to Us</a>
+      </nav>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__badge"><b>AI-FIRST</b> Software · Data · Marketing</div>
+          <h1>Smart technology that <span class="accent">moves</span> your business <span class="accent-2">forward</span>.</h1>
+          <p class="hero__lead">Zayden Tech Solutions builds custom software, ERP systems, web and mobile apps, AI chatbots and automation. We also handle your data, marketing and brand, so one team covers everything.</p>
+          <div class="hero__actions">
+            <a href="#services" class="btn btn--primary">Explore Our Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="contact.html" class="btn btn--outline" data-open-chat>Start a Project</a>
+          </div>
+          <ul class="hero__tags">
+            <li>Custom Software</li><li>ERP</li><li>AI Chatbots</li><li>Power BI</li><li>SEO &amp; Ads</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hv-card hv-card--main hv-dash">
+            <div class="hv-card__top"><i></i><i></i><i></i></div>
+            <div class="hv-title">Business Growth Dashboard</div>
+            <div class="hv-sub">AI-driven forecasting · live data</div>
+            <div class="hv-kpis">
+              <div><small>Leads</small><b>Rising</b><i class="up"></i></div>
+              <div><small>Forecast</small><b>On track</b><i class="up"></i></div>
+              <div><small>Chatbot</small><b>24/7</b><i class="live"></i></div>
+            </div>
+            <svg class="hv-line" viewBox="0 0 300 70" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="hvLine" x1="0" x2="1"><stop offset="0" stop-color="#35d0ff"/><stop offset="1" stop-color="#ef3b45"/></linearGradient>
+                <linearGradient id="hvFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#35d0ff" stop-opacity=".25"/><stop offset="1" stop-color="#35d0ff" stop-opacity="0"/></linearGradient>
+              </defs>
+              <path class="hv-line__fill" d="M0 58 C30 52 45 40 70 44 S110 30 140 34 S190 14 220 20 S270 6 300 4 V70 H0 Z" fill="url(#hvFill)"/>
+              <path class="hv-line__stroke" d="M0 58 C30 52 45 40 70 44 S110 30 140 34 S190 14 220 20 S270 6 300 4" fill="none" stroke="url(#hvLine)" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <div class="hv-bars"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="hv-card hv-card--float hv-card--a">
+            <div class="hv-icon hv-icon--cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+            </div>
+            <div><strong>AI Automation</strong><small>Workflows on autopilot</small></div>
+          </div>
+          <div class="hv-card hv-card--float hv-card--b">
+            <div class="hv-icon hv-icon--accent">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+            </div>
+            <div><strong>Campaign ROI</strong><small>Smart bidding &amp; targeting</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ 9 SERVICE BLOCKS (click to open details) ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">What we do</span>
+          <h2>Technology partners for a smarter tomorrow</h2>
+          <p>Tap any block to see everything included. From the code behind your operations to the campaigns that bring in customers, with AI built into each part.</p>
+        </div>
+
+        <div class="cards">
+          <a href="services.html#ai-workforce" class="card card--featured reveal" data-service="ai">
+            <span class="card__num">01</span>
+            <svg class="art card__art" aria-hidden="true"><use href="#art-ai"/></svg>
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 9h6v6H9zM9 1v4M15 1v4M9 19v4M15 19v4M19 9h4M19 15h4M1 9h4M1 15h4"/></svg></div>
+            <h3>AI Solutions</h3>
+            <p>Website and WhatsApp chatbots, AI voice calls, smart agents, lead qualification, custom ML and computer vision.</p>
+            <span class="card__link">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </a>
+          <a href="services.html#software" class="card reveal" data-service="software">
+            <span class="card__num">02</span>
+            <svg class="art card__art" aria-hidden="true"><use href="#art-software"/></svg>
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></div>
+            <h3>Software &amp; Technology</h3>
+            <p>Custom software, ERP, web portals, mobile apps, HR &amp; payroll, APIs and cloud hosting.</p>
+            <span class="card__link">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </a>
+          <a href="services.html#data" class="card reveal" data-service="data">
+            <span class="card__num">03</span>
+            <svg class="art card__art" aria-hidden="true"><use href="#art-data"/></svg>
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="5" width="3" height="13"/></svg></div>
+            <h3>Data &amp; Analytics</h3>
+            <p>Power BI dashboards, KPI systems, predictive analytics and database engineering.</p>
+            <span class="card__link">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </a>
+          <a href="services.html#support" class="card reveal" data-service="support">
+            <span class="card__num">04</span>
+            <svg class="art card__art" aria-hidden="true"><use href="#art-support"/></svg>
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>IT Support &amp; Maintenance</h3>
+            <p>Software and website care, backups, and AI-driven issue detection and security monitoring.</p>
+            <span class="card__link">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </a>
+          <a href="services.html#marketing" class="card reveal" data-service="marketing">
+            <span class="card__num">05</span>
+            <svg class="art card__art" aria-hidden="true"><use href="#art-marketing"/></svg>
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M8 11h6M11 8v6"/></svg></div>
+            <h3>Digital Marketing</h3>
+            <p>SEO, Google Ads and PPC, content and copywriting, and email campaigns with AI personalisation.</p>
+            <span class="card__link">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </a>
+          <a href="services.html#social" class="card reveal" data-service="social">
+            <span class="card__num">06</span>
+            <svg class="art card__art" aria-hidden="true"><use href="#art-social"/></svg>
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></div>
+            <h3>Social Media Management</h3>
+            <p>Instagram, Facebook and LinkedIn handled end to end: posts, reels, growth and monthly reports.</p>
+            <span class="card__link">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </a>
+          <a href="services.html#advertising" class="card reveal" data-service="advertising">
+            <span class="card__num">07</span>
+            <svg class="art card__art" aria-hidden="true"><use href="#art-advertising"/></svg>
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+            <h3>Digital Advertising</h3>
+            <p>Social, search, display and YouTube ads with remarketing, smart bidding and AI A/B testing.</p>
+            <span class="card__link">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </a>
+          <a href="services.html#branding" class="card reveal" data-service="branding">
+            <span class="card__num">08</span>
+            <svg class="art card__art" aria-hidden="true"><use href="#art-branding"/></svg>
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></div>
+            <h3>Branding &amp; Creative</h3>
+            <p>Logos, brand guidelines, social creatives, brochures, banners, promo videos and reels.</p>
+            <span class="card__link">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </a>
+          <a href="services.html#consulting" class="card reveal" data-service="consulting">
+            <span class="card__num">09</span>
+            <svg class="art card__art" aria-hidden="true"><use href="#art-consulting"/></svg>
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></div>
+            <h3>Consulting</h3>
+            <p>Digital transformation, AI adoption strategy, process automation and campaign planning.</p>
+            <span class="card__link">View services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCT: ZAYDEN CRM ============ -->
+    <section class="section section--soft crm" id="crm">
+      <div class="container">
+        <div class="crm__grid">
+          <div class="reveal">
+            <span class="eyebrow">Our product · Zayden CRM</span>
+            <h2>From first enquiry to final payment. <span class="text-accent">One place.</span></h2>
+            <p class="crm__lead">Stop juggling WhatsApp, Excel and notebooks. Win more deals and get paid faster.</p>
+            <ol class="crm-flow" aria-label="How work flows in Zayden CRM"><li>Lead</li><li>Quote</li><li>Job</li><li>Invoice</li><li>Paid</li></ol>
+            <div class="crm__actions">
+              <a href="https://zayden-crm-demo.vercel.app" class="btn btn--primary" target="_blank" rel="noopener">Try the Free Demo
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+              <a href="contact.html?service=Zayden%20CRM" class="btn btn--outline" data-open-chat data-chat-service="Zayden CRM">Get Zayden CRM</a>
+            </div>
+            <p class="crm__note">No sign-up. Opens instantly with sample data.</p>
+          </div>
+
+          <div class="crm-shot reveal" aria-hidden="true">
+            <div class="crm-shot__bar"><i></i><i></i><i></i><span>zayden-crm · Dashboard</span></div>
+            <div class="crm-shot__body">
+              <div class="crm-shot__side"><b>Z</b><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="crm-shot__main">
+                <div class="crm-kpis">
+                  <div><small>New leads</small><b>12</b></div>
+                  <div><small>Collected</small><b class="ok">₹2.6L</b></div>
+                  <div><small>Outstanding</small><b class="warn">₹48K</b></div>
+                </div>
+                <div class="crm-chart"><span style="--h:38%"></span><span style="--h:55%"></span><span style="--h:46%"></span><span style="--h:70%"></span><span style="--h:62%"></span><span style="--h:88%"></span></div>
+                <div class="crm-rows">
+                  <div><span>INV-0008 · Desert Rose</span><em class="paid">Paid</em></div>
+                  <div><span>QT-0003 · FitZone</span><em class="sent">Sent</em></div>
+                  <div><span>Domain renewal in 12 days</span><em class="due">Renew</em></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="crm-features">
+          <div class="crm-feat reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><h3>Never miss a lead</h3><p>Website enquiries land straight in your CRM.</p></div>
+          <div class="crm-feat reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><h3>Quotes &amp; invoices in a tap</h3><p>Branded PDFs, sent on WhatsApp or email.</p></div>
+          <div class="crm-feat reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/></svg><h3>Know what you&#x27;re owed</h3><p>Payments, dues and profit at a glance.</p></div>
+          <div class="crm-feat reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><h3>Renewals on autopilot</h3><p>Alerts before domains and hosting expire.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AI SECTION ============ -->
+    <section class="section section--glow">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">AI in every service</span>
+          <h2>Not just software. <span class="text-accent">Intelligent</span> software.</h2>
+          <p>We don't treat AI as a separate product. It is part of the ERP we build, the campaigns we run and the systems we maintain.</p>
+          <ul class="feature-list">
+            <li>
+              <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>
+              <div><strong>Forecasting &amp; anomaly detection</strong><span>ERP and BI that predict demand and flag unusual numbers before they become problems.</span></div>
+            </li>
+            <li>
+              <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>
+              <div><strong>Automation that removes busywork</strong><span>Invoice processing, smart workflows and 24/7 chatbots and voice agents on web, WhatsApp and phone.</span></div>
+            </li>
+            <li>
+              <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>
+              <div><strong>Marketing that learns</strong><span>AI targeting, smart bidding, lookalike audiences and performance prediction.</span></div>
+            </li>
+          </ul>
+        </div>
+        <div class="ai-visual reveal" aria-hidden="true">
+          <div class="ai-ring"></div>
+          <div class="ai-ring ai-ring--2"></div>
+          <div class="ai-ring ai-ring--3"></div>
+          <div class="ai-core">AI</div>
+          <span class="ai-node ai-node--1">Chatbots</span>
+          <span class="ai-node ai-node--2">Forecasting</span>
+          <span class="ai-node ai-node--3">Smart Bidding</span>
+          <span class="ai-node ai-node--4">Voice Agents</span>
+          <span class="ai-node ai-node--5">Fraud Detection</span>
+          <span class="ai-node ai-node--6">Automation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">How we work</span>
+          <h2>From idea to impact in four steps</h2>
+          <p>A clear process at every stage, so you always know what is happening and what comes next.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <h3>Discover</h3>
+            <p>We learn your business, goals and pain points, then recommend the right mix of technology and marketing.</p>
+          </div>
+          <div class="step reveal">
+            <h3>Design</h3>
+            <p>Wireframes, architecture and campaign plans that you review and approve before we build.</p>
+          </div>
+          <div class="step reveal">
+            <h3>Build &amp; Launch</h3>
+            <p>Agile development with regular demos, thorough testing and a smooth go-live on the cloud.</p>
+          </div>
+          <div class="step reveal">
+            <h3>Grow &amp; Support</h3>
+            <p>Ongoing maintenance, monitoring, analytics and optimisation as your business grows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2>Have a project in mind?</h2>
+            <p>Tell us what you need. We'll reply with a clear plan and quote, with no obligation.</p>
+          </div>
+          <a href="contact.html" class="btn btn--light">Get a Free Consultation
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICE DETAIL PANEL (filled from the templates below by main.js) ============ -->
+    <dialog class="svc-dialog" id="svc-dialog" aria-labelledby="svc-dialog-title">
+      <button class="svc-dialog__close" type="button" aria-label="Close" data-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="svc-dialog__head">
+        <span class="svc-block__num" data-f="num"></span>
+        <div>
+          <span class="svc-block__label" data-f="label"></span>
+          <h2 id="svc-dialog-title" data-f="name"></h2>
+          <p data-f="desc"></p>
+        </div>
+        <svg class="art svc-dialog__art" aria-hidden="true"><use data-f="art" href="#art-ai"/></svg>
+      </div>
+      <div class="svc-dialog__body" data-f="body"></div>
+      <div class="svc-dialog__foot">
+        <a class="btn btn--primary" data-f="enquire" href="contact.html">Enquire now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--outline" data-f="more" href="services.html">View all services</a>
+      </div>
+    </dialog>
+
+    <template id="svc-tpl-software" data-num="02" data-label="What&#x27;s included" data-name="Software &amp; Technology" data-desc="Business software, apps and cloud infrastructure built around how you actually work." data-more="services.html#software" data-enquire="Software &amp; Technology" data-art="software">
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-software"/></svg><h3>Custom Software</h3><ul>
+            <li>Business applications and CRM systems</li><li>Billing and accounting software</li><li>Workflow automation</li><li class="ai">Smart workflows and AI decision systems</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-software"/></svg><h3>ERP Solutions</h3><ul>
+            <li>Accounting and finance modules</li><li>Inventory and warehouse management</li><li>Project management</li><li class="ai">AI demand forecasting</li><li class="ai">Smart reporting and anomaly detection</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-software"/></svg><h3>Web Development</h3><ul>
+            <li>Business and corporate websites</li><li>E-commerce stores</li><li>Client and admin portals</li><li class="ai">AI product recommendations</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-software"/></svg><h3>Mobile Apps</h3><ul>
+            <li>Android apps</li><li>iOS apps</li><li>Cross-platform apps (Flutter / React Native)</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-software"/></svg><h3>HR &amp; Payroll</h3><ul>
+            <li>HR management system</li><li>Time and attendance integration</li><li>Payroll processing</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-software"/></svg><h3>API &amp; Integration</h3><ul>
+            <li>Payment gateway integration</li><li>Third-party API integration</li><li class="ai">AI API integration (OpenAI and automation tools)</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-software"/></svg><h3>Cloud &amp; Hosting</h3><ul>
+            <li>Cloud deployment on AWS and Azure</li><li>Server setup and maintenance</li><li class="ai">AI model hosting and deployment</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-software"/></svg><h3>UI/UX Design</h3><ul>
+            <li>Website UI design</li><li>App interface design</li><li>Clickable prototypes for early feedback</li></ul></div>
+</div>
+    </template>
+    <template id="svc-tpl-data" data-num="03" data-label="What&#x27;s included" data-name="Data &amp; Analytics" data-desc="Turn scattered numbers into clear decisions." data-more="services.html#data" data-enquire="Data &amp; Analytics" data-art="data">
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-data"/></svg><h3>Business Intelligence</h3><ul>
+            <li>Power BI dashboards</li><li>KPI systems</li><li>Data visualisation</li><li class="ai">AI-driven insights and predictions</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-data"/></svg><h3>Data Analysis</h3><ul>
+            <li>Sales and financial analysis</li><li>Customer behaviour insights</li><li>Automated reporting</li><li class="ai">Predictive analytics and demand forecasting</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-data"/></svg><h3>Database Services</h3><ul>
+            <li>Database design</li><li>SQL optimisation</li><li>Data migration</li></ul></div>
+</div>
+    </template>
+    <template id="svc-tpl-ai" data-num="01" data-label="What&#x27;s included" data-name="AI Solutions" data-desc="Ready-to-deploy chatbots, voice agents and AI assistants for your customer conversations, plus custom AI built for your specific problems." data-more="services.html#ai-workforce" data-enquire="Custom AI &amp; Machine Learning" data-art="ai">
+<h3 class="svc-dialog__group">Chatbots, voice calls &amp; AI agents</h3>
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-ai"/></svg><h3>Zayden Agents</h3><span class="sub__label">AI Agents</span><ul><li>Answers questions from your own documents and knowledge base</li>
+              <li>Runs multi-step workflows: forms, approvals and record updates</li>
+              <li>Hands over to your team when a person is needed</li>
+              <li>Works across your website, WhatsApp and internal tools</li></ul></div>
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-ai"/></svg><h3>VoicePulse</h3><span class="sub__label">Automated AI Calls</span><ul><li>Reminder, renewal and payment follow-up calls</li>
+              <li>Books and reschedules appointments on your calendar</li>
+              <li>Call outcomes and summaries logged automatically</li>
+              <li>Passes interested customers straight to your sales team</li></ul></div>
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-ai"/></svg><h3>ChatSpark</h3><span class="sub__label">Website AI Chatbots</span><ul><li>Trained on your products, pricing and FAQs</li>
+              <li>Collects name, number and requirement from every visitor</li>
+              <li>Hands over to live chat for complex questions</li>
+              <li>Adds to any website with a single snippet</li></ul></div>
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-ai"/></svg><h3>WaveBot</h3><span class="sub__label">WhatsApp &amp; Messenger Bots</span><ul><li>Instant replies on WhatsApp and Facebook Messenger</li>
+              <li>Sends quotations and catalogues on request</li>
+              <li>Order status and delivery updates</li>
+              <li>Reminders and offers to customers who opt in</li></ul></div>
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-ai"/></svg><h3>LeadLens</h3><span class="sub__label">Lead Qualification</span><ul><li>Asks qualifying questions on every new enquiry</li>
+              <li>Scores leads so your team calls the hottest first</li>
+              <li>Automatic follow-up messages for leads not yet ready</li>
+              <li>Weekly pipeline summary for your sales team</li></ul></div>
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-ai"/></svg><h3>LinkFlow</h3><span class="sub__label">CRM &amp; System Integration</span><ul><li>Leads and conversations saved to your CRM</li>
+              <li>Live stock, pricing and order data from your ERP</li>
+              <li>Payment links and gateway integration</li>
+              <li>Custom APIs and webhooks for any other system</li></ul></div>
+</div>
+<h3 class="svc-dialog__group">Custom AI &amp; machine learning</h3>
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-ai"/></svg><h3>Machine Learning</h3><ul>
+            <li class="ai">Custom ML model development</li><li class="ai">Recommendation engines</li><li class="ai">Fraud detection systems</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-ai"/></svg><h3>AI Automation</h3><ul>
+            <li class="ai">Business process automation</li><li class="ai">Invoice and document processing</li><li class="ai">Workflow automation</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-ai"/></svg><h3>Computer Vision <span class="tag-opt">Advanced</span></h3><ul>
+            <li class="ai">Image recognition</li><li class="ai">Face detection systems</li><li class="ai">Document scanning</li></ul></div>
+</div>
+    </template>
+    <template id="svc-tpl-support" data-num="04" data-label="What&#x27;s included" data-name="IT Support &amp; Maintenance" data-desc="Keep your systems fast, secure and running." data-more="services.html#support" data-enquire="IT Support &amp; Maintenance" data-art="support">
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-support"/></svg><h3>Technical Support</h3><ul>
+            <li>Software maintenance and updates</li><li>Bug fixes and performance tuning</li><li class="ai">AI-based issue detection and alerts</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-support"/></svg><h3>Website Maintenance</h3><ul>
+            <li>Updates and regular backups</li><li>Uptime checks</li><li class="ai">AI security monitoring and threat detection</li></ul></div>
+</div>
+    </template>
+    <template id="svc-tpl-marketing" data-num="05" data-label="What&#x27;s included" data-name="Digital Marketing" data-desc="Get found, get clicked and get chosen." data-more="services.html#marketing" data-enquire="Digital Marketing" data-art="marketing">
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-marketing"/></svg><h3>SEO</h3><ul>
+            <li>On-page SEO</li><li>Off-page SEO</li><li>Technical SEO</li><li class="ai">AI keyword research and competitor analysis</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-marketing"/></svg><h3>SEM &amp; PPC</h3><ul>
+            <li>Google Ads campaigns</li><li>PPC management</li><li class="ai">AI bid optimisation and targeting</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-marketing"/></svg><h3>Content Marketing</h3><ul>
+            <li>Blog writing</li><li>Website content</li><li>Copywriting</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-marketing"/></svg><h3>Email Marketing</h3><ul>
+            <li>Campaigns and automation</li><li>Newsletter design</li><li class="ai">AI personalisation and targeting</li></ul></div>
+</div>
+    </template>
+    <template id="svc-tpl-social" data-num="06" data-label="What&#x27;s included" data-name="Social Media Management" data-desc="A consistent, engaging presence on the platforms where your customers spend their time." data-more="services.html#social" data-enquire="Social Media Management" data-art="social">
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-social"/></svg><h3>Account Management</h3><ul>
+            <li>Instagram, Facebook and LinkedIn handling</li><li>Profile optimisation</li><li class="ai">AI scheduling at the best times for your audience</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-social"/></svg><h3>Content Creation</h3><ul>
+            <li>Posts, reels and captions</li><li class="ai">AI-assisted creatives and captions</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-social"/></svg><h3>Growth Strategy</h3><ul>
+            <li>Engagement strategies</li><li class="ai">AI audience analysis and targeting</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-social"/></svg><h3>Analytics &amp; Reporting</h3><ul>
+            <li>Monthly performance reports</li><li class="ai">AI insights and recommendations</li></ul></div>
+</div>
+    </template>
+    <template id="svc-tpl-advertising" data-num="07" data-label="What&#x27;s included" data-name="Digital Advertising" data-desc="Paid campaigns aimed at the right people, with a budget planned for return." data-more="services.html#advertising" data-enquire="Digital Advertising" data-art="advertising">
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-advertising"/></svg><h3>Social Media Ads</h3><ul>
+            <li>Facebook, Instagram and LinkedIn ads</li><li class="ai">AI audience targeting and lookalike modelling</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-advertising"/></svg><h3>Google Ads</h3><ul>
+            <li>Search, Display and YouTube ads</li><li class="ai">AI campaign optimisation and smart bidding</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-advertising"/></svg><h3>Remarketing</h3><ul>
+            <li>Retargeting campaigns</li><li class="ai">AI-based visitor behaviour tracking</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-advertising"/></svg><h3>Campaign Management</h3><ul>
+            <li>Budget planning</li><li>ROI optimisation</li><li class="ai">AI A/B testing and performance prediction</li></ul></div>
+</div>
+    </template>
+    <template id="svc-tpl-branding" data-num="08" data-label="What&#x27;s included" data-name="Branding &amp; Creative" data-desc="A brand people recognise and remember." data-more="services.html#branding" data-enquire="Branding &amp; Creative" data-art="branding">
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-branding"/></svg><h3>Brand Identity</h3><ul>
+            <li>Logo design</li><li>Brand guidelines</li><li>Colour and typography systems</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-branding"/></svg><h3>Graphic Design</h3><ul>
+            <li>Social media creatives</li><li>Brochures, posters and banners</li><li>Marketing materials</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-branding"/></svg><h3>Video Editing</h3><ul>
+            <li>Promo videos</li><li>Social media reels</li></ul></div>
+</div>
+    </template>
+    <template id="svc-tpl-consulting" data-num="09" data-label="What&#x27;s included" data-name="Consulting" data-desc="Expert guidance on technology, operations and marketing." data-more="services.html#consulting" data-enquire="Consulting" data-art="consulting">
+<div class="sub-grid">
+<div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-consulting"/></svg><h3>IT Consulting</h3><ul>
+            <li>Digital transformation roadmaps</li><li class="ai">AI adoption strategy for your business</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-consulting"/></svg><h3>Business Consulting</h3><ul>
+            <li>Process automation</li><li>Cost optimisation</li></ul></div>
+          <div class="sub"><svg class="art sub__art" aria-hidden="true"><use href="#art-consulting"/></svg><h3>Marketing Consulting</h3><ul>
+            <li>Campaign strategy</li><li class="ai">AI-based market analysis</li></ul></div>
+</div>
+    </template>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo-light.png" alt="Zayden Tech Solutions">
+          <p>Zayden Tech Solutions LLP: your AI workforce, plus the software, data and marketing to grow your business.</p>
+          <div class="socials">
+            <a data-href="linkedin" href="#" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+            <a data-href="instagram" href="#" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.2 2.3 2.3 4.2 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.7 2.1 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.7-.2 5.6-2.1 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.7-2.1-5.6-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1-.1-1.3-.1-4s0-3 .1-4C3.9 5.3 5.2 4 7.9 3.9c1-.1 1.4-.1 4.1-.1z"/></svg></a>
+            <a data-href="facebook" href="#" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.4 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">All Services</a></li>
+            <li><a href="index.html#crm">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Talk to us</h4>
+          <ul>
+            <li><a data-contact="phone" data-href="phone" href="tel:+918431945251">+91 8431945251</a></li>
+            <li><a data-contact="phone2" data-href="phone2" href="tel:+971556655128">+971 55 66 55128</a></li>
+            <li><a data-contact="email" data-href="email" href="mailto:zaydentechnology@gmail.com">zaydentechnology@gmail.com</a></li>
+            <li data-contact="regions">UAE • Saudi Arabia • India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Zayden Tech Solutions LLP. All rights reserved.</span>
+        <span>AI Workforce · Software · Data · Marketing</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="float-btn" data-href="whatsapp" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.2 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.3z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
