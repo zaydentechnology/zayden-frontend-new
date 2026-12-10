@@ -118,7 +118,7 @@
     const chips = [...block.querySelectorAll("[data-filter]")];
     const search = block.querySelector("[data-psearch]");
     const empty = block.querySelector("[data-pempty]");
-    let group = "all";
+    let group = (chips.find((x) => x.classList.contains("on")) || {dataset: {filter: "all"}}).dataset.filter;
     const apply = () => {
       const q = (search?.value || "").trim().toLowerCase();
       let shown = 0;
@@ -137,5 +137,6 @@
       if (search.value && group !== "all") { group = "all"; chips.forEach((x) => x.classList.toggle("on", x.dataset.filter === "all")); }
       apply();
     });
+    apply();
   });
 })();
