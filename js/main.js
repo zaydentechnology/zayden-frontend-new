@@ -543,14 +543,15 @@ function initServiceNav() {
 const QUOTE_CATALOG = {
   "Software & Technology": ["Custom Software", "ERP Solutions", "Web Development", "Mobile Apps", "HR & Payroll", "API & Integration", "Cloud & Hosting", "UI/UX Design"],
   "Data & Analytics": ["Business Intelligence", "Data Analysis", "Database Services"],
-  "AI Solutions": ["Website AI Chatbots", "WhatsApp & Messenger Bots", "Automated AI Calls", "AI Agents", "Lead Qualification", "CRM & System Integration", "Machine Learning", "AI Automation", "Computer Vision"],
+  "AI Solutions": ["Zayden AI Receptionist", "Zayden AI Sales Agent", "Website AI Chatbots", "WhatsApp & Messenger Bots", "Automated AI Calls", "AI Agents", "Lead Qualification", "CRM & System Integration", "Machine Learning", "AI Automation", "Computer Vision"],
   "IT Support & Maintenance": ["Technical Support", "Website Maintenance"],
   "Digital Marketing": ["SEO", "SEM & PPC", "Content Marketing", "Email Marketing"],
   "Social Media Management": ["Account Management", "Content Creation", "Growth Strategy", "Analytics & Reporting"],
   "Digital Advertising": ["Social Media Ads", "Google Ads", "Remarketing", "Campaign Management"],
   "Branding & Creative": ["Brand Identity", "Graphic Design", "Video Editing"],
   "Consulting": ["IT Consulting", "Business Consulting", "Marketing Consulting"],
-  "Products": ["Zayden CRM"],
+  "Business Platforms": ["Zayden CRM", "Zayden ERP", "Zayden HRMS", "Zayden Books"],
+  "Zayden Suites": ["Zayden Clinic Suite", "Zayden Polyclinic & Hospital Suite", "Zayden Physiotherapy Centre Suite", "Zayden Gym Suite", "Zayden Accounting & Audit Suite", "Zayden Typing Centre & PRO Suite", "Zayden Architecture & Interior Suite", "Zayden Manpower Suite", "Zayden Mobile Suite", "Zayden Laundry Suite", "Zayden Restaurant Suite", "Zayden Salon & Spa Suite", "Zayden Garage Suite", "Zayden Car Wash & Detailing Suite", "Zayden Cleaning & Pest Control Suite", "Zayden Rental Suite", "Zayden School Suite", "Zayden Coaching Suite", "Zayden Madrasa Result Suite", "Meelad Pro", "Zayden Masjid & Mahallu Suite", "Zayden Charity & NGO Suite", "Zayden Hotel & Holiday Home Suite", "Zayden Event & Wedding Suite", "Zayden Trading Suite", "Zayden Logistics Suite", "Zayden Shipping & Customs Clearance Suite", "Zayden Manufacturing Suite", "Zayden Property Suite", "Zayden Construction Suite", "Zayden Facility Management Suite"],
 };
 const QUOTE_NOT_SURE = "Not sure yet, please advise";
 // Links like contact.html?service=ChatSpark still pre-select the right options
@@ -559,7 +560,8 @@ const QUOTE_ALIASES = {
   "voicepulse": ["AI Solutions", "Automated AI Calls"], "zayden agents": ["AI Solutions", "AI Agents"],
   "leadlens": ["AI Solutions", "Lead Qualification"], "linkflow": ["AI Solutions", "CRM & System Integration"],
   "custom ai & machine learning": ["AI Solutions"],
-  "zayden crm": ["Products", "Zayden CRM"], "crm": ["Products", "Zayden CRM"],
+  "crm": ["Business Platforms", "Zayden CRM"], "erp": ["Business Platforms", "Zayden ERP"],
+  "custom ai & ml": ["AI Solutions", "Machine Learning"], "ai receptionist": ["AI Solutions", "Zayden AI Receptionist"], "ai sales agent": ["AI Solutions", "Zayden AI Sales Agent"],
 };
 const EMAILJS_SDK = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js";
 
@@ -668,7 +670,7 @@ function createQuoteBot(root, presetRaw) {
     { key: "subservices",
       multi: (d) => d.services.map((m) => ({ group: m, options: QUOTE_CATALOG[m] })).concat([{ group: "", options: [QUOTE_NOT_SURE] }]),
       presetPick: (p) => p && p.sub,
-      ask: (d) => d.services.length > 1 ? "Nice! Which of these do you need? Pick any that apply." : (d.services[0] === "Products" ? "Great choice! Which of our products are you interested in?" : `Nice! Which ${d.services[0]} services do you need?`) },
+      ask: (d) => d.services.length > 1 ? "Nice! Which of these do you need? Pick any that apply." : (["Business Platforms", "Zayden Suites"].includes(d.services[0]) ? "Great choice! Which of our products are you interested in?" : `Nice! Which ${d.services[0]} services do you need?`) },
     { key: "message", type: "text", placeholder: "e.g. A website chatbot that books appointments",
       ask: () => "Almost done! Briefly describe your project. What would you like to build or improve?" },
   ];
@@ -1020,7 +1022,7 @@ function initQuoteBot() {
     } else bot.start();
     return;
   }
-  if (document.body.classList.contains("home")) initQuoteWidget();
+  if (document.body.classList.contains("home") || document.body.dataset.chat === "widget") initQuoteWidget();
 }
 
 /* Home page: floating chat that offers itself once the visitor scrolls past the hero */
@@ -1061,6 +1063,7 @@ function initQuoteWidget() {
     if (presetRaw !== undefined) bot.restart(presetRaw);
     else bot.start();
   };
+  window.ZaydenChat = { open }; // product panels open the chat with that product picked
   const close = () => {
     wrap.classList.remove("open");
     launcher.setAttribute("aria-expanded", "false");
